@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+node_modules/
+frontend/dist/
+backend/.env
+frontend/.env
+backend/vocalsense.db
+data/raw/*
+!data/raw/README.md
+ml/artifacts/*
+!ml/artifacts/.gitkeep
+.pytest_cache/

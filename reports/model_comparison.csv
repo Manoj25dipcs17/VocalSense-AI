@@ -1,0 +1,4 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,train_seconds,cv_f1_macro,best_params
+Logistic Regression,0.5333,0.5441,0.5312,0.5308,0.124,0.3874,"{""C"": 0.1}"
+Support Vector Machine (RBF),0.5194,0.5473,0.5182,0.5171,1.067,0.4087,"{""C"": 100, ""gamma"": 0.001}"
+Random Forest,0.4639,0.4754,0.4479,0.4377,1.187,0.3354,"{""max_depth"": null, ""min_samples_leaf"": 2}"
